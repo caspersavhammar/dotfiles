@@ -58,6 +58,9 @@ alias conf='cd ~/.config'
 alias zshconf="nvim ~/.zshrc"
 alias w++="g++ -std=c++20 -Wall -Wextra -pedantic -Weffc++"
 alias e++="g++ -std=c++20 -Wall -Wextra -pedantic -Weffc++ -Werror"
+alias w++17='g++ -std=c++17 -Wall -Wextra -Wpedantic -Weffc++ -Wold-style-cast -g'
+alias e++17='g++ -std=c++17 -Wall -Wextra -Wpedantic -Weffc++ -Wold-style-cast -Werror -g'
+alias getlab='~/Documents/getlab-cli/staff_cli.py'
 
 setopt HIST_EXPIRE_DUPS_FIRST
 setopt HIST_IGNORE_DUPS
