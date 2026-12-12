@@ -30,7 +30,7 @@ set $menu $rofi_cmd -show combi -combi-modes drun#run -modes combi
 #
 # output HDMI-A-1 {
 #     resolution 1920x1080
-#     position 2560 0
+#     position 2560 300
 #     scale 1
 # }
 
@@ -106,6 +106,8 @@ input "type:touchpad" {
     bindsym $mod+p exec ~/.config/sway/blackout.sh
 
     input type:keyboard xkb_numlock enabled
+
+    bindsym $mod+n exec swaync-client -t -sw
 
     # Screenshotting tool:
     # bindsym Print exec --no-startup-id scrot '%Y-%m-%d-%H%M%S.png' -e 'mv $f ~/Downloads/'
