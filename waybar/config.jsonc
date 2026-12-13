@@ -1,128 +1,147 @@
 {
-  // inspo: https://github.com/Egosummiki/dotfiles/tree/master/waybar
-  "layer": "top", // Waybar at top layer
-  "position": "top", // Waybar at the bottom of your screen
-  "height": 24, // Waybar height
-  // "width": 1366, // Waybar width
-  // Choose the order of the modules
-  "modules-left": ["sway/workspaces", "sway/mode", "custom/spotify"],
-  // "modules-center": ["sway/window"],
-  "modules-right": [
-    "pulseaudio",
-    "network",
-    "power-profiles-daemon",
-    "cpu",
-    "memory",
-    "backlight",
-    "battery",
-    "tray",
-    "sway/language",
-    "clock",
-  ],
-  "sway/workspaces": {
-    "disable-scroll": true,
-    "all-outputs": false,
-    "format": "{name}:{windows}",
-    "format-window-separator": ",",
-    "window-rewrite-default": "{class}",
-    "window-rewrite": {
-      // link for icons: https://www.nerdfonts.com/cheat-sheet
-      "class<firefox>": "󰈹",
-      "title<nvim>": "",
-      "title<tmux>": "",
-      "title<tmux a>": "",
-      "class<com.mitchellh.ghostty>": "",
-      "class<discord>": "",
-      "class<Spotify>": "",
-      "class<steam>": "",
-      "class<org.kde.okular>": "",
-      "class<org.kde.dolphin>": "",
-      "class<blueman-manager>": "",
+    // inspo: https://github.com/Egosummiki/dotfiles/tree/master/waybar
+    "layer": "top",
+    "position": "top",
+    "height": 24,
+    // Choose the order of the modules
+    "modules-left": [
+        "sway/workspaces",
+        "sway/mode",
+        "custom/spotify"
+    ],
+    // "modules-center": ["sway/window"],
+    "modules-right": [
+        "pulseaudio",
+        "network",
+        "power-profiles-daemon",
+        "cpu",
+        "memory",
+        "backlight",
+        "battery",
+        "tray",
+        "sway/language",
+        "clock",
+    ],
+    "sway/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": false,
+        "format": "{name}:{windows}",
+        "format-window-separator": ",",
+        "window-rewrite-default": "{class}",
+        "window-rewrite": {
+            // link for icons: https://www.nerdfonts.com/cheat-sheet
+            "class<firefox>": "󰈹",
+            "title<nvim>": "",
+            "title<tmux>": "",
+            "title<tmux a>": "",
+            "class<com.mitchellh.ghostty>": "",
+            "class<discord>": "",
+            "class<Spotify>": "",
+            "class<steam>": "",
+            "class<org.kde.okular>": "",
+            "class<org.kde.dolphin>": "",
+            "class<blueman-manager>": "",
+        },
+        "format-icons": {
+            "1:web": "",
+            "2:code": "",
+            "3:term": "",
+            "4:work": "",
+            "5:music": "",
+            "6:docs": "",
+            "urgent": "",
+            "focused": "",
+            "default": "",
+        },
     },
-    "format-icons": {
-      "1:web": "",
-      "2:code": "",
-      "3:term": "",
-      "4:work": "",
-      "5:music": "",
-      "6:docs": "",
-      "urgent": "",
-      "focused": "",
-      "default": "",
+    "sway/mode": {
+        "format": "<span style=\"italic\">{}</span>",
     },
-  },
-  "sway/mode": {
-    "format": "<span style=\"italic\">{}</span>",
-  },
-  "pulseaudio": {
-    // "scroll-step": 1, // %, can be a float
-    "format": "{volume}% {icon} {format_source}",
-    "format-bluetooth": "{volume}% {icon} {format_source}",
-    "format-bluetooth-muted": "󰓄 {icon} {format_source}",
-    "format-muted": "󰝟 {format_source}",
-    "format-source": "{volume}% ",
-    "format-source-muted": "",
-    "format-icons": {
-      "headphone": "",
-      "phone": "",
-      "portable": "",
-      "car": "",
-      "default": ["", "", ""],
+    "pulseaudio": {
+        // "scroll-step": 1, // %, can be a float
+        "format": "{volume}% {icon} {format_source}",
+        "format-bluetooth": "{volume}% {icon} {format_source}",
+        "format-bluetooth-muted": "󰓄 {icon} {format_source}",
+        "format-muted": "󰝟 {format_source}",
+        "format-source": "{volume}% ",
+        "format-source-muted": "",
+        "format-icons": {
+            "headphone": "",
+            "phone": "",
+            "portable": "",
+            "car": "",
+            "default": [
+                "",
+                "",
+                ""
+            ],
+        },
+        "on-click": "pavucontrol",
     },
-    "on-click": "pavucontrol",
-  },
-  "network": {
-    // "interface": "wlp2s0", // (Optional) To force the use of this interface
-    "format-wifi": "{essid}: ({signalStrength}%) ",
-    "format-ethernet": "{ifname}: {ipaddr}/{cidr} 󰈁",
-    "format-disconnected": "Disconnected ⚠",
-  },
-  "power-profiles-daemon": {
-    "format": " {icon} ",
-    "tooltip-format": "Power profile: {profile}\nDriver: {driver}",
-    "tooltip": true,
-    "format-icons": {
-      "default": "",
-      "performance": "",
-      "balanced": "",
-      "power-saver": "",
+    "network": {
+        // "interface": "wlp2s0", // (Optional) To force the use of this interface
+        "format-wifi": "{essid}: ({signalStrength}%) ",
+        "format-ethernet": "{ifname}: {ipaddr}/{cidr} 󰈁",
+        "format-disconnected": "Disconnected ⚠",
     },
-  },
-  "backlight": {
-    // "device": "acpi_video1",
-    "format": "{percent}% {icon}",
-    "format-icons": ["🌑", "🌘", "🌗", "🌖", "🌕"],
-  },
-  "cpu": {
-    "format": "{usage}% ",
-  },
-  "memory": {
-    "format": "{used:0.1f} GiB ",
-  },
-  "battery": {
-    "bat": "BAT0",
-    "states": {
-      // "good": 95,
-      "warning": 30,
-      "critical": 15,
+    "power-profiles-daemon": {
+        "format": " {icon} ",
+        "tooltip-format": "Power profile: {profile}\nDriver: {driver}",
+        "tooltip": true,
+        "format-icons": {
+            "default": "",
+            "performance": "",
+            "balanced": "",
+            "power-saver": "",
+        },
     },
-    "format": "{capacity}% {icon}",
-    // "format-good": "", // An empty format will hide the module
-    // "format-full": "",
-    "format-icons": ["", "", "", "", ""],
-  },
-  "tray": {
-    // "icon-size": 21,
-    "spacing": 10,
-  },
-  "clock": {
-    "format-alt": "{:%Y-%m-%d}",
-  },
-  "custom/spotify": {
-    "format": "  {}",
-    "max-length": 40,
-    "interval": 30, // Remove this if your script is endless and write in loop
-    "exec": "$HOME/.config/waybar/mediaplayer.sh 2> /dev/null", // Script in resources folder
-    "exec-if": "pgrep spotify",
-  },
+    "backlight": {
+        // "device": "acpi_video1",
+        "format": "{percent}% {icon}",
+        "format-icons": [
+            "🌑",
+            "🌘",
+            "🌗",
+            "🌖",
+            "🌕"
+        ],
+    },
+    "cpu": {
+        "format": "{usage}% ",
+    },
+    "memory": {
+        "format": "{used:0.1f} GiB ",
+    },
+    "battery": {
+        "bat": "BAT0",
+        "states": {
+            // "good": 95,
+            "warning": 30,
+            "critical": 15,
+        },
+        "format": "{capacity}% {icon}",
+        // "format-good": "", // An empty format will hide the module
+        // "format-full": "",
+        "format-icons": [
+            "",
+            "",
+            "",
+            "",
+            ""
+        ],
+    },
+    "tray": {
+        // "icon-size": 21,
+        "spacing": 10,
+    },
+    "clock": {
+        "format-alt": "{:%Y-%m-%d}",
+    },
+    "custom/spotify": {
+        "format": "  {}",
+        "max-length": 40,
+        "interval": 30, // Remove this if your script is endless and write in loop
+        "exec": "$HOME/.config/waybar/mediaplayer.sh 2> /dev/null", // Script in resources folder
+        "exec-if": "pgrep spotify",
+    },
 }
