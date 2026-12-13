@@ -18,8 +18,8 @@
         "memory",
         "backlight",
         "battery",
-        "tray",
         "sway/language",
+        "tray",
         "clock",
     ],
     "sway/workspaces": {
