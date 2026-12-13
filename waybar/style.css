@@ -43,23 +43,27 @@ window#waybar {
 #network,
 #cpu,
 #memory,
-#custom-spotify,
 #battery,
 #tray,
 #clock,
+#backlight,
+#language,
+#power-profiles-daemon,
 #mode {
-  padding: 0 3px;
-  margin: 0 2px;
+  padding: 0 0.6rem;
+  margin: 0 0.25rem;
+  border-radius: 6px;
+  /* background-color: #181825; */
+  background-color: #1e1e2e;
+  /* padding: 0 3px; */
+  /* margin: 0 2px; */
 }
 
 #pulseaudio {
-  background-color: #f1c40f;
-  color: #000000;
-}
+  color: #f1c40f;}
 
 #pulseaudio.muted {
-  background-color: #90b1b1;
-  color: #2a5c45;
+  color: #a6adc8;
 }
 
 #pulseaudio:hover {
@@ -67,50 +71,40 @@ window#waybar {
 }
 
 #network {
-  background-color: #2980b9;
+  color: #74c7ec;
 }
 
 #network.disconnected {
-  background: #f53c3c;
+  color: #f53c3c;
 }
 
 #power-profiles-daemon.performance {
-  background-color: #f53c3c;
-  color: #ffffff;
+  color: #f53c3c;
 }
 
 #power-profiles-daemon.balanced {
-  background-color: #2980b9;
-  color: #ffffff;
+  color: #2980b9;
 }
 
 #power-profiles-daemon.power-saver {
-  background-color: #2ecc71;
-  color: #000000;
+  color: #2ecc71;
 }
 
 #cpu {
-  background-color: #2ecc71;
-  color: #000000;
+  color: #2ecc71;
 }
 
 #memory {
-  background-color: #9b59b6;
-}
-
-#backlight {
-  background-color: #90b1b1;
+  color: #9b59b6;
 }
 
 #battery {
-  background-color: #ffffff;
-  color: #000000;
+  color: #ffffff;
 }
 
 #battery.charging,
 #battery.plugged {
-  color: #ffffff;
-  background-color: #26a65b;
+  color: #26a65b;
 }
 
 @keyframes blink {
@@ -131,13 +125,12 @@ window#waybar {
   animation-direction: alternate;
 }
 
-#tray {
-}
-
 #clock {
   font-weight: bold;
 }
 
 #custom-spotify {
+  padding: 0 0.6rem;
+  margin: 0 0.25rem;
   color: rgb(102, 220, 105);
 }
