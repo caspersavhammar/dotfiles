@@ -89,11 +89,11 @@ window#waybar {
 }
 
 #memory {
-    color: #9b59b6;
+    color: #cba6f7;
 }
 
 #battery {
-    color: #ffffff;
+    color: #2ecc71;
 }
 
 #battery.charging,
