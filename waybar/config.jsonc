@@ -135,7 +135,7 @@
         "spacing": 10,
     },
     "clock": {
-        "format": " {:L%a %d %b,  %H:%M}",
+        "format": "{:L%a %d %b %H:%M}",
         "calendar": {
             "format": {
                 "days": "<span weight='normal'>{}</span>",
