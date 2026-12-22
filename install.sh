@@ -13,7 +13,7 @@ ln -s ~/.dotfiles/zshrc ~/.zshrc
 ln -s ~/.dotfiles/gitconfig ~/.gitconfig
 ln -s ~/.dotfiles/rofi/ ~/.local/share/
 sudo pacman -Syu
-sudo pacman -S dolphin wl-mirror brighnessctl npm lazygit swaync swaybg swaylock ttf-jetbrains-mono-nerd valgrind gdb gcc python zsh-autosuggestions zsh-syntax-highlighting zsh lua luarocks okular fastfetch fzf neovim vim vi btop htop bat scrot tmux rofi typst ghostty discord
+sudo pacman -S dolphin wl-mirror brightnessctl npm lazygit swaync swaybg swaylock ttf-jetbrains-mono-nerd valgrind gdb gcc python zsh-autosuggestions zsh-syntax-highlighting zsh lua luarocks okular fastfetch fzf neovim vim vi btop htop bat scrot tmux rofi typst ghostty discord
 
 git clone git@github.com:caspersavhammar/ghosttyConfig.git ~/.config/
 mv ~/.config/ghosttyConfig ~/.config/ghostty
