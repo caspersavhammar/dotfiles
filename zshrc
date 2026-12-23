@@ -51,7 +51,7 @@ fi
 set -o vi
 
 alias sshs='ssh casav@100.82.138.77'
-alias sshd='ssh casav@100.96.125.37'
+alias sshd='ssh casav@100.99.118.104'
 alias nv='nvim'
 alias ff='fastfetch'
 alias conf='cd ~/.config'
