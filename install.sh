@@ -7,4 +7,3 @@
 ./scripts/installParu.sh
 
 # install oh-my-zsh: https://ohmyz.sh/
-# tmux plugin managar: git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
